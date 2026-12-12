@@ -13,9 +13,11 @@
   "browser_specific_settings": {
     "gecko": {
       "id": "eredes-ha-token@extension",
-      "strict_min_version": "121.0"
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["authenticationInfo"]
+      }
     }
   },
   "options_page": "options.html",
   "action": { "default_title": "E-REDES → Home Assistant", "default_popup": "popup.html" }
-}
